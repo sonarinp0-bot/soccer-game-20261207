@@ -36,6 +36,22 @@ WebAudio sounds (kick, whistle, goal cheer).
   warned in plain words that the prototype/kit files had triggered an
   execution-risk safety check.
 
-## Validation (this session)
+## Validation (this session, 2026-12-07 23:05–23:20 WIB)
 
-- (filled in below as checks run)
+- Repo created 2026-12-07T16:05:56Z (after the 16:00:00Z opening), public,
+  homepage + topics (makefun, ai-agents, bounties, games) set via gh.
+- All 8 game JS files pass `node --check`.
+- Screenshots retaken in this session (tools/shots-rebuild.mjs, Playwright
+  Chromium in tools/browsers/): 4 ok, no console errors, 1280x480 JPEG,
+  1-start 73 KiB (title, clock 1:30), 2-play 51 KiB (live play, clock 1:07),
+  3-goal 56 KiB (GOAL! banner, 1–0, confetti), 4-end 60 KiB (Full time panel,
+  SUN 1–0 EMB, clock 0:00). All four visually checked.
+- Play-test (tools/playtest-rebuild.mjs): after kick-off + move + shoot,
+  clock 88.1s, phase play, ball moved to (738,174), no errors; pause/resume ok.
+- main.ts run twice to /tmp/out1 and /tmp/out2: byte-identical (diff -r clean);
+  dossier.json 377,663 bytes.
+- Kit check (dry-run, no transcripts — transcripts_present fails as expected
+  at this stage): PASS competition_open, snapshot, license_osi, entrypoint.
+  Note from the check: this kit copy is level 139, the site is at level 152 —
+  the parent may want to re-download the kit before bundling.
+- NOT submitted — parent bundles transcripts and submits.
